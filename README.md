@@ -239,16 +239,6 @@ jupyter notebook notebooks/EstateIQ_Model.ipynb
 
 ---
 
-## Roadmap
-
-- [ ] Deploy a public live demo
-- [ ] Add per-prediction feature explanations (SHAP)
-- [ ] Expand coverage to more cities and societies
-- [ ] Expose the model through a REST API
-- [ ] Add automated tests and CI
-
----
-
 ## Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to open an issue or submit a pull request.
