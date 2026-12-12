@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏠 EstateIQ
+# EstateIQ
 
 ### Intelligent Property Valuation Platform
 
@@ -9,11 +9,11 @@
 [![CatBoost](https://img.shields.io/badge/CatBoost-1.2-FFCC00?style=flat-square)](https://catboost.ai/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.10-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![pandas](https://img.shields.io/badge/pandas-3.1-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![License](https://img.shields.io/badge/License-Academic-lightgrey?style=flat-square)](#-license)
+[![License](https://img.shields.io/badge/License-Academic-lightgrey?style=flat-square)](#license)
 
 **EstateIQ** estimates residential property prices in **Bahawalpur, Lahore, and Islamabad** using a tuned CatBoost regression model, wrapped in a fast, modern, ChatGPT-inspired Streamlit interface.
 
-[Overview](#-overview) · [Screenshots](#-screenshots) · [Features](#-features) · [How It Works](#-how-it-works) · [Model Performance](#-model-performance) · [Getting Started](#-getting-started) · [Project Structure](#-project-structure)
+[Overview](#overview) · [Screenshots](#screenshots) · [Features](#features) · [How It Works](#how-it-works) · [Model Performance](#model-performance) · [Getting Started](#getting-started) · [Project Structure](#project-structure)
 
 <br/>
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Property valuation form | Prediction result |
 |:--:|:--:|
@@ -32,7 +32,7 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
 Buying or selling a home usually starts with one difficult question: *what is this property actually worth?* EstateIQ answers it with data instead of guesswork.
 
@@ -44,21 +44,21 @@ It was built as a university Machine Learning project with a focus on two things
 
 ---
 
-## ✨ Features
+## Features
 
-| | Feature | Description |
-|---|---|---|
-| 🎯 | **Accurate valuation** | A tuned CatBoost regressor achieves an **R² of 0.99** on held-out test data. |
-| 🧾 | **17 structured inputs** | Location, area, rooms, condition, parking, and plot/utility flags. |
-| 🔗 | **Dependent dropdowns** | City → Society → Location options stay consistent; invalid combinations are rejected. |
-| ⚙️ | **End-to-end pipeline** | Serialized `ColumnTransformer` + CatBoost model, loaded once and cached. |
-| 💰 | **PKR-native output** | Prices formatted with Pakistani digit grouping (e.g. `Rs. 4,50,00,000`). |
-| 🌙 | **Polished dark UI** | Custom CSS, responsive layout, sidebar navigation, and a clean result dialog. |
-| 🧠 | **Log-target modelling** | Training on `log1p(price)` keeps predictions stable across price ranges. |
+| Feature | Description |
+|:--|:--|
+| **Accurate valuation** | A tuned CatBoost regressor achieves an **R² of 0.99** on held-out test data. |
+| **17 structured inputs** | Location, area, rooms, condition, parking, and plot/utility flags. |
+| **Dependent dropdowns** | City → Society → Location options stay consistent; invalid combinations are rejected. |
+| **End-to-end pipeline** | Serialized `ColumnTransformer` + CatBoost model, loaded once and cached. |
+| **PKR-native output** | Prices formatted with Pakistani digit grouping (e.g. `Rs. 4,50,00,000`). |
+| **Polished dark UI** | Custom CSS, responsive layout, sidebar navigation, and a clean result dialog. |
+| **Log-target modelling** | Training on `log1p(price)` keeps predictions stable across price ranges. |
 
 ---
 
-## 🔍 How It Works
+## How It Works
 
 ```text
  Property details (17 inputs)
@@ -92,7 +92,7 @@ It was built as a university Machine Learning project with a focus on two things
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 Evaluated on a **held-out 10% test split** (1,000 properties) that was never seen during training:
 
@@ -120,7 +120,7 @@ Evaluated on a **held-out 10% test split** (1,000 properties) that was never see
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```text
 EstateIQ/
@@ -142,7 +142,7 @@ EstateIQ/
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 The model was trained on **`Bwp_Lhr_Isb_dataset.csv`**:
 
@@ -162,7 +162,7 @@ The dataset is bundled at **`data/Bwp_Lhr_Isb_dataset.csv`**, so the app runs ou
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -210,7 +210,7 @@ Open **http://localhost:8501** in your browser.
 
 ---
 
-## 📓 Notebook
+## Notebook
 
 `notebooks/EstateIQ_Model.ipynb` documents the full modelling workflow:
 
@@ -230,7 +230,7 @@ jupyter notebook notebooks/EstateIQ_Model.ipynb
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - **Coverage is limited** to the cities, societies, and locations present in the training data.
 - Predictions are **model estimates**, not formal property appraisals or financial advice.
@@ -239,7 +239,7 @@ jupyter notebook notebooks/EstateIQ_Model.ipynb
 
 ---
 
-## 🗺 Roadmap
+## Roadmap
 
 - [ ] Deploy a public live demo
 - [ ] Add per-prediction feature explanations (SHAP)
@@ -249,7 +249,7 @@ jupyter notebook notebooks/EstateIQ_Model.ipynb
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to open an issue or submit a pull request.
 
@@ -261,13 +261,13 @@ Contributions, issues, and feature requests are welcome. Feel free to open an is
 
 ---
 
-## 📄 License
+## License
 
 This project is released under the **EstateIQ Academic License** — free for personal, academic, and educational use with attribution. Commercial valuation use is not permitted. See [`LICENSE`](LICENSE) for the full terms.
 
 ---
 
-## 👤 Author
+## Author
 
 **Haris Waheed** — Software Engineering student · Backend Development & Database Architecture
 
